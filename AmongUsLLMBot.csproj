@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>AmongUsLLMBot</AssemblyName>
+    <Description>Claude LLM-controlled AI player plugin for Among Us (BepInEx 6 IL2CPP)</Description>
+    <Version>1.1.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(AmongUsDir)\BepInEx\core\BepInEx.Core.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\core\BepInEx.Unity.IL2CPP.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\core\0Harmony.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\core\Il2CppInterop.Runtime.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\Assembly-CSharp.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\Hazel.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\Il2Cppmscorlib.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.IMGUIModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.ImageConversionModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.InputLegacyModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.Physics2DModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.ScreenCaptureModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.TextRenderingModule.dll" />
+    <Reference Include="$(AmongUsDir)\BepInEx\interop\UnityEngine.UI.dll" />
+  </ItemGroup>
+</Project>
