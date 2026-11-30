@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace AmongUsLLMBot
 {
-    [BepInPlugin("com.user.amongusllmbot", "AmongUsLLMBot", "3.0.0")]
+    [BepInPlugin("com.user.amongusllmbot", "AmongUsLLMBot", "1.0.0")]
     public class Plugin : BasePlugin
     {
         internal static ManualLogSource Logger;

@@ -4,7 +4,6 @@ A BepInEx plugin that lets an LLM (via the Claude CLI, Antigravity CLI, or an HT
 
 ## Use only in private or local games
 - Do not use this in public online lobbies. It can break Among Us's rules and may get your account restricted.
-- This build has no web dashboard, no remote access, and no automatic lobby joining or hopping.
 
 ## Features
 - Meeting chat and voting.
